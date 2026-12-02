@@ -72,14 +72,14 @@ header {
   isolation: isolate;
   background-color: rgba(255, 255, 255, 0);
   transition: background-color 0.25s ease, box-shadow 0.25s ease;
-  box-shadow: 0 1px 0 0 rgba(220, 220, 220, 0);
+  box-shadow: 0 1px 0 0 rgba(228, 228, 228, 0);
 }
 
 header.scrolled {
   background-color: rgba(255, 255, 255, 0.8);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 1px 0 0 rgba(220, 220, 220, 1);
+  box-shadow: 0 1px 0 0 rgba(228, 228, 228, 0.5);
 }
 
 nav {
@@ -792,10 +792,15 @@ section:first-of-type {
   pointer-events: none;
 }
 
-.card-btn--static svg,
-.card:hover .card-btn--static svg,
-.card-btn--static:hover svg {
+.card-btn--static svg:not(.ai-loader-spinner),
+.card:hover .card-btn--static svg:not(.ai-loader-spinner),
+.card-btn--static:hover svg:not(.ai-loader-spinner) {
   transform: none !important;
+}
+
+.card-btn--static .ai-loader-spinner {
+  width: 14px;
+  height: 14px;
 }
 
 /* ─── AI Process Combined Card ───────────────────────────────────────────── */
@@ -858,7 +863,7 @@ section:first-of-type {
   align-items: center;
   gap: 0.75rem;
   flex-shrink: 0;
-  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
 }
 
 .ai-tool-logo {
@@ -874,19 +879,11 @@ section:first-of-type {
   transform: translateY(-1px) scale(1.08);
 }
 
-.ai-learning-content {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.75rem;
-  margin-top: 0.25rem;
-}
-
 .ai-learning-loader {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  margin-top: 0.2rem;
 }
 
 .ai-loader-spinner {
