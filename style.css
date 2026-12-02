@@ -84,10 +84,23 @@ nav {
 }
 
 .nav-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   font-size: 1rem;
   font-weight: 550;
   letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
   color: var(--foreground);
+}
+
+.nav-logo {
+  height: 1.125rem;
+  width: auto;
+  flex-shrink: 0;
+  object-fit: contain;
 }
 
 .nav-links {
