@@ -14,12 +14,12 @@
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="public/favicon.svg" />
 
-  <!-- Inter font via Google Fonts -->
+  <!-- Inter, Playfair Display & Cormorant Garamond fonts via Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=2.2" />
+  <link rel="stylesheet" href="style.css?v=2.8" />
 
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -48,12 +48,12 @@
           <li><a href="#about">About</a></li>
           <li><a href="#notable-wins">Work</a></li>
           <li><a href="#contact">Contact</a></li>
-          <li><a href="https://drive.google.com/file/d/10N0X7fQd_vvsOlTVwezWzUbTb-U2IwVU/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="nav-resume">Resume <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a></li>
+          <li><a href="resume.html">Resume</a></li>
         </ul>
 
         <!-- Mobile: Resume always visible + hamburger -->
         <div class="nav-mobile">
-          <a href="https://drive.google.com/file/d/10N0X7fQd_vvsOlTVwezWzUbTb-U2IwVU/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="nav-resume">Resume <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+          <a href="resume.html" class="nav-mobile-link">Resume</a>
           <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
             <span></span><span></span><span></span>
           </button>
@@ -321,7 +321,6 @@
                 </div>
               </div>
               <div class="ui-gallery-banner-content">
-                <p class="card-label">Curated Visual Archive</p>
                 <h3 class="ui-gallery-banner-title">UI Gallery</h3>
                 <p class="ui-gallery-banner-desc">
                   A visual collection of playful user interfaces, responsive SaaS dashboards across web, mobile, tablet, wearable platforms.
@@ -383,7 +382,10 @@
               </div>
               <div class="exp-content">
                 <div>
-                  <h3>Job search tool</h3>
+                  <h3>
+                    <svg class="exp-title-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    Job search tool
+                  </h3>
                   <p>A comprehensive job search tool to update profile and job requirement. Automatically finds relevant companies and jobs. Auto generated custom resume and coverletter to match best ATS.</p>
                 </div>
                 <div class="card-footer">
@@ -415,7 +417,10 @@
               </div>
               <div class="exp-content">
                 <div>
-                  <h3>Personalised News app</h3>
+                  <h3>
+                    <svg class="exp-title-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                    Personalised News app
+                  </h3>
                   <p>A personal distraction free news app built for self. Fetches stories by the keywords given.</p>
                 </div>
                 <div class="card-footer">
@@ -434,7 +439,10 @@
               </div>
               <div class="exp-content">
                 <div>
-                  <h3>Personal Workout app</h3>
+                  <h3>
+                    <svg class="exp-title-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                    Personal Workout app
+                  </h3>
                   <p>A workout plan and schedule app with personalised exercises. Stripped down to necessary features for a distraction free experience.</p>
                 </div>
                 <div class="card-footer">
@@ -446,71 +454,46 @@
               </div>
             </a>
 
-            <a href="https://rarearun-todoapp.vercel.app/" target="_blank" rel="noopener noreferrer"
-               class="card reveal" style="transition-delay:240ms">
-              <div class="exp-thumb">
-                <img src="public/Thumb-todoapp.png" alt="To do app screenshot" />
+            <article class="card exp-card--full card--static ai-process-card reveal" style="transition-delay:240ms" aria-label="Using AI across the process">
+              <div class="ai-process-thumbs">
+                <div class="ai-process-thumb ai-process-thumb--first">
+                  <img src="public/Thumb-todoapp.png" alt="To do app screenshot" />
+                </div>
+                <div class="ai-process-thumb ai-process-thumb--second">
+                  <img src="public/Memorise-game.png" alt="Memorise game screenshot" />
+                </div>
               </div>
               <div class="exp-content">
                 <div>
-                  <h3>To do app</h3>
-                  <p>A simple to do list app built with Claude design and Claude code.</p>
+                  <h3>Using AI across the process</h3>
+                  <div class="ai-learning-content">
+                    <div class="ai-learning-loader" aria-hidden="true" title="In progress">
+                      <svg class="ai-loader-spinner" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="1.0" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.12" transform="rotate(30 12 12)" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.20" transform="rotate(60 12 12)" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.28" transform="rotate(90 12 12)" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.36" transform="rotate(120 12 12)" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.44" transform="rotate(150 12 12)" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.52" transform="rotate(180 12 12)" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.60" transform="rotate(210 12 12)" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.68" transform="rotate(240 12 12)" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.76" transform="rotate(270 12 12)" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.84" transform="rotate(300 12 12)" />
+                        <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.92" transform="rotate(330 12 12)" />
+                      </svg>
+                    </div>
+                    <p class="ai-learning-text">Building and learning Ai tools and workflows to help the end to end design &amp; building process</p>
+                  </div>
                 </div>
-                <div class="card-footer">
-                  <span class="btn card-btn">
-                    View project
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-                  </span>
+                <div class="ai-learning-logos" aria-label="AI tools: Antigravity, Claude, ChatGPT">
+                  <img src="public/logo-antigravity.png" alt="Antigravity logo" class="ai-tool-logo" title="Antigravity" />
+                  <img src="public/logo-claude.png" alt="Claude logo" class="ai-tool-logo" title="Claude" />
+                  <img src="public/logo-chatgpt.svg" alt="ChatGPT logo" class="ai-tool-logo" title="ChatGPT" />
                 </div>
               </div>
-            </a>
+            </article>
 
-            <a href="https://rarearun-memorise.vercel.app/" target="_blank" rel="noopener noreferrer"
-               class="card reveal" style="transition-delay:320ms">
-              <div class="exp-thumb">
-                <img src="public/Memorise-game.png" alt="Memorise game screenshot" />
-              </div>
-              <div class="exp-content">
-                <div>
-                  <h3>Memorise game</h3>
-                  <p>A mind exercise game with remembering the sequence of numbers in a grid, progressing difficulty in time. Built and refined with Opencode.</p>
-                </div>
-                <div class="card-footer">
-                  <span class="btn card-btn">
-                    View project
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-                  </span>
-                </div>
-              </div>
-            </a>
-
-          </div>
-
-          <div class="ai-learning-card reveal" style="transition-delay:360ms" aria-label="AI workflows in progress">
-            <div class="ai-learning-logos" aria-label="AI tools: Antigravity, Claude, ChatGPT">
-              <img src="public/logo-antigravity.png" alt="Antigravity logo" class="ai-tool-logo" title="Antigravity" />
-              <img src="public/logo-claude.png" alt="Claude logo" class="ai-tool-logo" title="Claude" />
-              <img src="public/logo-chatgpt.svg" alt="ChatGPT logo" class="ai-tool-logo" title="ChatGPT" />
-            </div>
-            <div class="ai-learning-content">
-              <div class="ai-learning-loader" aria-hidden="true" title="In progress">
-                <svg class="ai-loader-spinner" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="1.0" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.12" transform="rotate(30 12 12)" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.20" transform="rotate(60 12 12)" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.28" transform="rotate(90 12 12)" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.36" transform="rotate(120 12 12)" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.44" transform="rotate(150 12 12)" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.52" transform="rotate(180 12 12)" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.60" transform="rotate(210 12 12)" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.68" transform="rotate(240 12 12)" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.76" transform="rotate(270 12 12)" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.84" transform="rotate(300 12 12)" />
-                  <line x1="12" y1="2" x2="12" y2="6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.92" transform="rotate(330 12 12)" />
-                </svg>
-              </div>
-              <p class="ai-learning-text">Building and learning Ai tools and workflows to help the end to end design &amp; building process</p>
-            </div>
           </div>
 
         </div>
@@ -541,12 +524,11 @@
               </a>
             </li>
             <li class="contact-item">
-              <a href="https://drive.google.com/file/d/10N0X7fQd_vvsOlTVwezWzUbTb-U2IwVU/view?usp=drive_link"
-                 target="_blank" rel="noopener noreferrer" class="contact-link">
+              <a href="resume.html" class="contact-link">
                 <span class="contact-label">Resume</span>
                 <span class="contact-hint">
-                  <span class="hint-text">Download PDF</span>
-                  <span aria-hidden="true">↗</span>
+                  <span class="hint-text">View &amp; download PDF</span>
+                  <span aria-hidden="true">→</span>
                 </span>
               </a>
             </li>
@@ -555,6 +537,15 @@
                 <span class="contact-label">Email</span>
                 <span class="contact-hint">
                   <span class="hint-text">rarearunkumar@gmail.com</span>
+                  <span aria-hidden="true">↗</span>
+                </span>
+              </a>
+            </li>
+            <li class="contact-item">
+              <a href="tel:+918884267136" class="contact-link">
+                <span class="contact-label">Mobile</span>
+                <span class="contact-hint">
+                  <span class="hint-text">+91 8884267136</span>
                   <span aria-hidden="true">↗</span>
                 </span>
               </a>
