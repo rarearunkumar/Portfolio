@@ -1040,8 +1040,8 @@ section:first-of-type {
   opacity: 1;
 }
 
-.card:hover .card-btn svg,
-.card-btn:hover svg {
+.card:hover .card-btn svg:not(.card-btn-device-icon),
+.card-btn:hover svg:not(.card-btn-device-icon) {
   transform: translate(2px, -2px);
 }
 
